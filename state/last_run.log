@@ -1,4 +1,4 @@
-run at 2026-12-09T05:43:41.011610+00:00
+run at 2026-12-09T20:58:05.060738+00:00
 mode: publish; token set: True; channel set: True
 getMe: ok @esim_georgia_bot
 getChat: ok Квартиры в Тбилиси🇬🇪 type=supergroup
@@ -14,25 +14,27 @@ ss.ge qiravdeba-dghiurad p1 ru newest: <HTTPError 403: 'Forbidden'>
 ss.ge: falling back to default order for qiravdeba-dghiurad
   attempt 1 failed after 0.0s: <HTTPError 403: 'Forbidden'> https://home.ss.ge/ru/udzravi-qoneba/l/bina/qiravdeba-dghiurad?cityIdList=95&page=1
 ss.ge qiravdeba-dghiurad p1 ru default: <HTTPError 403: 'Forbidden'>
-  attempt 1 failed after 0.0s: <HTTPError 403: 'Forbidden'> https://home.ss.ge/ka/udzravi-qoneba/l/bina/qiravdeba-dghiurad?cityIdList=95&page=1
+  attempt 1 failed after 0.1s: <HTTPError 403: 'Forbidden'> https://home.ss.ge/ka/udzravi-qoneba/l/bina/qiravdeba-dghiurad?cityIdList=95&page=1
 ss.ge qiravdeba-dghiurad p1 ka default: <HTTPError 403: 'Forbidden'>
 ss.ge: collected 0
-  GET ok in 2.0s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=2&real_estate_types=1&cities=1&page=1
-  GET ok in 2.9s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=2&real_estate_types=1&cities=1&page=2
-  GET ok in 3.9s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=2&real_estate_types=1&cities=1&page=3
-  GET ok in 6.5s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=7&real_estate_types=1&cities=1&page=1
-  GET ok in 5.3s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=7&real_estate_types=1&cities=1&page=2
+  GET ok in 3.8s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=2&real_estate_types=1&cities=1&page=1
+  GET ok in 5.2s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=2&real_estate_types=1&cities=1&page=2
+  GET ok in 4.5s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=2&real_estate_types=1&cities=1&page=3
+  GET ok in 7.3s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=7&real_estate_types=1&cities=1&page=1
+  GET ok in 10.2s: https://www.myhome.ge/ru/nedvizhimost/?deal_types=7&real_estate_types=1&cities=1&page=2
 myhome.ge: collected 120
-  GET ok in 2.9s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-vera-26954491/
-  GET ok in 3.7s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-ozero-lisi-26954369/
-myhome.ge listing page failed: RuntimeError('no __NEXT_DATA__ on https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-ozero-lisi-26954369/')
-  GET ok in 3.1s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-saburtalo-26953939/
-  GET ok in 1.9s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-eliia-26950981/
-  GET ok in 0.7s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-saburtalo-26950218/
-  GET ok in 0.6s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-bagebi-26950034/
-  GET ok in 1.4s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-1-komnatnaia-novoe-zdanie-kvartira-v-avlabari-26949523/
-  GET ok in 0.5s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-saburtalo-26948592/
-  GET ok in 1.0s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-nadzaladevi-26948184/
-  GET ok in 0.8s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-plato-nucebidze-26947800/
-0 new eligible listings (ss.ge 0, myhome.ge 0)
-posted 0
+  GET ok in 3.0s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-ortacala-26968306/
+  GET ok in 7.0s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-vake-26967286/
+  GET ok in 3.2s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-didi-digomi-26966426/
+  attempt 1 failed after 33.1s: <HTTPError 502: 'Bad Gateway'> https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-ozero-
+  attempt 2 failed after 5.0s: <HTTPError 502: 'Bad Gateway'> https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-ozero-
+myhome.ge listing page failed: <HTTPError 502: 'Bad Gateway'>
+  GET ok in 2.3s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-staroe-zdanie-kvartira-v-vake-26965412/
+  GET ok in 3.3s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-nadzaladevi-26963787/
+  GET ok in 3.0s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-vera-26963732/
+  GET ok in 4.0s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-staroe-zdanie-kvartira-v-sololaki-26963374/
+  GET ok in 3.8s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-3-komnatnaia-novoe-zdanie-kvartira-v-saburtalo-26961135/
+  GET ok in 4.7s: https://www.myhome.ge/ru/nedvizhimost/sdaetsia-2-komnatnaia-novoe-zdanie-kvartira-v-vake-26959936/
+2 new eligible listings (ss.ge 0, myhome.ge 2)
+posted mh:26967286 from myhome.ge
+posted 1
